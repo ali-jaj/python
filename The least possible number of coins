@@ -1,0 +1,9 @@
+a = int(input('how much money is it?'))
+hundred = a // 100
+twenty = (a % 100) // 20
+ten = ((a % 100) % 20) // 10
+five = ((a % 100) % 20 % 10) // 5
+one = (((a % 100) % 20) % 10) % 5
+
+print(f'hundred: {hundred},twenty: {twenty}, ten: {ten}, five: {five}, one: {one}')
+print(f'so the least possible number of coins is: {hundred+twenty+ten+five+one}')
