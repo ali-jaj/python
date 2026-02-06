@@ -1,0 +1,4 @@
+a = int(input())
+yekan = a % 10
+sadgan = (a // 100) % 10
+print(a - yekan - (sadgan * 100) + yekan * 100 + sadgan)
