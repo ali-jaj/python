@@ -1,0 +1,5 @@
+p = float(input('enter the circumference of the circle: '))
+diameter = int(p / 3.14)
+surface = (diameter / 2) ** 2 * 3.14
+print(diameter)
+print(surface)
